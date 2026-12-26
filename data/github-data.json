@@ -2,12 +2,6 @@
   "calendar": {
     "days": [
       {
-        "count": 0,
-        "date": "2025-12-25",
-        "level": 0,
-        "weekday": 3
-      },
-      {
         "count": 1,
         "date": "2025-12-26",
         "level": 1,
@@ -2190,10 +2184,16 @@
         "date": "2026-12-24",
         "level": 0,
         "weekday": 3
+      },
+      {
+        "count": 0,
+        "date": "2026-12-25",
+        "level": 0,
+        "weekday": 4
       }
     ],
-    "end_date": "2026-12-24",
-    "start_date": "2025-12-25",
+    "end_date": "2026-12-25",
+    "start_date": "2025-12-26",
     "total_contributions": 650,
     "weeks": [
       {
@@ -2201,12 +2201,7 @@
           null,
           null,
           null,
-          {
-            "count": 0,
-            "date": "2025-12-25",
-            "level": 0,
-            "weekday": 3
-          },
+          null,
           {
             "count": 1,
             "date": "2025-12-26",
@@ -4651,7 +4646,12 @@
             "level": 0,
             "weekday": 3
           },
-          null,
+          {
+            "count": 0,
+            "date": "2026-12-25",
+            "level": 0,
+            "weekday": 4
+          },
           null,
           null
         ],
@@ -4659,7 +4659,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-25T10:51:54Z",
+  "generated_at": "2026-12-26T10:23:14Z",
   "notice": "Public GitHub data (unauthenticated fetch).",
   "profile": {
     "avatar_url": "https://avatars.githubusercontent.com/u/127079657?v=4",
