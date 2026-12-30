@@ -3,12 +3,6 @@
     "days": [
       {
         "count": 1,
-        "date": "2025-12-29",
-        "level": 1,
-        "weekday": 0
-      },
-      {
-        "count": 1,
         "date": "2025-12-30",
         "level": 1,
         "weekday": 1
@@ -2190,20 +2184,21 @@
         "date": "2026-12-28",
         "level": 0,
         "weekday": 0
+      },
+      {
+        "count": 0,
+        "date": "2026-12-29",
+        "level": 0,
+        "weekday": 1
       }
     ],
-    "end_date": "2026-12-28",
-    "start_date": "2025-12-29",
-    "total_contributions": 647,
+    "end_date": "2026-12-29",
+    "start_date": "2025-12-30",
+    "total_contributions": 646,
     "weeks": [
       {
         "days": [
-          {
-            "count": 1,
-            "date": "2025-12-29",
-            "level": 1,
-            "weekday": 0
-          },
+          null,
           {
             "count": 1,
             "date": "2025-12-30",
@@ -4648,7 +4643,12 @@
             "level": 0,
             "weekday": 0
           },
-          null,
+          {
+            "count": 0,
+            "date": "2026-12-29",
+            "level": 0,
+            "weekday": 1
+          },
           null,
           null,
           null,
@@ -4659,7 +4659,7 @@
       }
     ]
   },
-  "generated_at": "2026-12-29T11:22:44Z",
+  "generated_at": "2026-12-30T10:58:40Z",
   "notice": "Public GitHub data (unauthenticated fetch).",
   "profile": {
     "avatar_url": "https://avatars.githubusercontent.com/u/127079657?v=4",
@@ -4672,7 +4672,7 @@
   "schema_version": 1,
   "source": "live",
   "stats": {
-    "active_days": 220,
+    "active_days": 219,
     "current_streak": 0,
     "followers": 3,
     "following": 13,
